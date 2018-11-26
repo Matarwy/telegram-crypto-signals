@@ -30,6 +30,8 @@ import logs
 import structlog
 import copy
 
+import utils.transport
+import utils.session
 #To store config per user
 users_config = dict()
 users_market_data = dict()
